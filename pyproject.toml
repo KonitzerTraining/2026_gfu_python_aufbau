@@ -1,0 +1,33 @@
+[project]
+name = "osint-werkstatt"
+version = "1.0.0"
+description = "Kursprojekt Python Aufbau: Daten aus Web und APIs gewinnen, auswerten und speichern"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.31",
+    "beautifulsoup4>=4.12",
+    "playwright>=1.45",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "SQLAlchemy>=2.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+weitergeben = ["pyinstaller>=6"]
+
+[project.scripts]
+werkstatt-server = "werkstatt.testserver:main"
+werkstatt-kette = "werkstatt.kette:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["browser: braucht Playwright mit installiertem Chromium"]

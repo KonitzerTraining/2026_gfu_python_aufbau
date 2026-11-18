@@ -1,0 +1,14 @@
+[project]
+name = "linkpruefer"
+version = "0.3.1"
+description = "Prüft, ob die Links in einer Textdatei erreichbar sind (Übungswerkzeug)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["requests>=2.31"]
+
+[project.scripts]
+linkpruefer = "linkpruefer.cli:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
