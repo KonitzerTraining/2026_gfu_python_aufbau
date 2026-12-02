@@ -1,8 +1,8 @@
 # OSINT-Werkstatt · Python Aufbau
 
-Kursprojekt zur zweitägigen Schulung **„Python Aufbau – Daten aus Web und APIs gewinnen, auswerten und speichern“** (Konitzer Training, Dezember 2026). Es setzt die Python-Grundlagenschulung fort: Datentypen, Funktionen, Klassen, Dateien, JSON, CSV und erste Schritte mit SQLAlchemy werden vorausgesetzt.
+Kursprojekt zur zweitägigen Schulung **„Python Aufbau – Daten aus Web und APIs gewinnen, auswerten und speichern“** (Konitzer Training, Dezember 2026). Vorausgesetzt werden Datentypen, Funktionen, Klassen, Dateien, JSON, CSV und erste Schritte mit SQLAlchemy.
 
-**Version 1.0** (18.11.2026) – passend zum Handbuch Version 1.0. Git-Tag `v1.0`, Änderungen in [CHANGELOG.md](CHANGELOG.md).
+**Version 1.2** (02.12.2026) – passend zum Handbuch Version 1.2, das als [Python_Aufbau_Handbuch_v1.2.pdf](Python_Aufbau_Handbuch_v1.2.pdf) im Projekt liegt. Git-Tag `v1.2`, Änderungen in [CHANGELOG.md](CHANGELOG.md).
 
 Der Code ist ausführlich kommentiert. Verweise wie `→ Handbuch 4.6 „Retry mit Backoff“` führen zum passenden Abschnitt im Handbuch.
 

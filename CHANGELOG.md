@@ -7,6 +7,15 @@ git checkout v1.0      # genau diesen Stand auschecken
 git diff v1.0 v1.1     # Änderungen zwischen zwei Ständen
 ```
 
+## v1.2 – 02.12.2026
+
+Handbuch Version 1.2, jetzt als PDF im Projekt (`Python_Aufbau_Handbuch_v1.2.pdf`). Der Code ist gegenüber v1.0 unverändert.
+
+- Jedes Listing nennt in der ersten Zeile seine Datei im Kursprojekt (oder dass es ein freies Beispiel ist), der Text davor sagt, warum es an dieser Stelle steht.
+- Paginierung mit Cursor ausführlicher erklärt: was der Server schickt, der Ablauf in Runden, die Methode `alle_mit_cursor`.
+- Aufrufe aller Skripte mit Varianten, etwa Protokoll in eine Datei (`2> abruf.log`, `> lauf.log 2>&1`, `| tee`), Optionen von Übungsserver, pytest, `linkpruefer` und `kette`; Übersicht im Anhang „Skripte und Aufrufe“.
+- Seit Handbuch 1.1: `pip freeze`, Projekt mit uv, Arbeiten ohne Internet, Hinweise zu PowerShell und VS Code, Auffrischung zu Klassen; neu in 1.2 ein kurzer Abschnitt „Hintergrundwissen“.
+
 ## v1.0 – 18.11.2026
 
 Handbuch Version 1.0 (erste Fassung).
