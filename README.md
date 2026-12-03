@@ -51,7 +51,7 @@ API-Schlüssel des Übungsservers: `schulung-2026` (Header `X-API-Key`). Rate-Li
 │   ├── sammlung.py       SQLAlchemy-2-Modelle                            Kapitel 10
 │   ├── auswertung.py     pandas: bereinigen, verbinden, Excel            Kapitel 11
 │   └── kette.py          Zusatz: alle Schritte in einem Durchlauf
-├── beispiele/            kurze Skripte je Kapitel (k03_… bis k11_…)
+├── beispiele/            kurze Skripte je Kapitel (k03_… bis k11_…), dazu demo_hashen und demo_urls
 ├── gui/                 Oberfläche mit PySide6 (Kapitel 12), Weitergabe (Kapitel 13)
 ├── werkzeuge/linkpruefer kleines „Fremdwerkzeug“ zum Installieren und Anpassen (Kapitel 2)
 ├── tests/                pytest

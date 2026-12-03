@@ -16,6 +16,7 @@ Handbuch Version 1.3 (`Python_Aufbau_Handbuch_v1.3.pdf`).
 - Übungen: Die Übung Auswertungskette entfällt, „Programm weitergeben“ ist jetzt Ü11 (bisher Ü12). Das Modul `werkstatt.kette` bleibt im Projekt.
 - Im Handbuch beginnt jedes Thema mit einem einfachen, fallunabhängigen Einführungsbeispiel.
 - 82 Tests (6 davon nur mit PySide6).
+- Zusätzliche Vorführungen ohne Server, nur Standardbibliothek: `beispiele/demo_hashen.py` (Dateien hashen, SHA256SUMS schreiben und prüfen) und `beispiele/demo_urls.py` (URLs zerlegen, Tracking-Parameter entfernen, vereinheitlichen).
 
 ## v1.2 – 02.12.2026
 
