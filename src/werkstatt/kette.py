@@ -1,4 +1,4 @@
-"""Abschlussübung: die ganze Auswertungskette in einem Durchlauf.
+"""Zusatz: die ganze Auswertungskette in einem Durchlauf.
 
     API abfragen → Merkmale per Regex → in SQLite ablegen (SQLAlchemy) → mit pandas auswerten
 
@@ -7,7 +7,7 @@ Aufruf (Übungsserver läuft in einem zweiten Terminal):
     python -m werkstatt.kette --server http://127.0.0.1:8000 --ausgabe ergebnis/
 
 Ohne laufenden Server startet ``--eigener-server`` einen im Hintergrund.
-→ Handbuch 12 „Abschlussübung: Auswertungskette“
+Die Bausteine erklärt das Handbuch in den Kapiteln 4, 7, 10 und 11.
 """
 
 from __future__ import annotations
@@ -29,7 +29,7 @@ log = logging.getLogger("werkstatt.kette")
 
 
 def schritt_1_abholen(server: str, schluessel: str):
-    """→ Handbuch 12.3, Schritt 1"""
+    """Schritt 1: alle Beiträge über die API abholen."""
     with ApiClient(server, schluessel) as api:
         beitraege = api.beitraege()
     log.info("%d Beiträge abgeholt", len(beitraege))
@@ -37,7 +37,7 @@ def schritt_1_abholen(server: str, schluessel: str):
 
 
 def schritt_2_und_3_speichern(beitraege, db_url: str, server: str):
-    """Merkmale suchen und alles in der Sammlung ablegen. → Handbuch 12.3, Schritte 2 und 3"""
+    """Schritte 2 und 3: Merkmale suchen und alles in der Sammlung ablegen."""
     engine = verbinden(db_url)
     anzahl_merkmale = 0
     with Session(engine) as sitzung:
@@ -60,7 +60,7 @@ JOIN merkmal m ON m.id = f.merkmal_id
 
 
 def schritt_4_auswerten(engine) -> dict[str, pd.DataFrame]:
-    """→ Handbuch 12.3, Schritt 4"""
+    """Schritt 4: mit pandas auswerten."""
     funde = pd.read_sql_query(SQL_FUNDE, engine)
     # SQLite kennt keine Zeitzonen – beim Lesen wieder als UTC kennzeichnen, dann Ortszeit
     funde["zeit"] = pd.to_datetime(funde["zeit"], utc=True).dt.tz_convert(BERLIN)

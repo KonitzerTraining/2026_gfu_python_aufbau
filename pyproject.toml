@@ -15,7 +15,11 @@ dependencies = [
 
 [project.optional-dependencies]
 test = ["pytest>=8"]
-weitergeben = ["pyinstaller>=6"]
+# Oberfläche in gui/ (Kapitel 12). Essentials = QtCore, QtGui, QtWidgets u. a.,
+# ohne WebEngine und Multimedia. Unter Linux ab 6.10 nur mit glibc 2.34 oder neuer.
+gui = ["PySide6-Essentials>=6.8"]
+# Oberfläche als Programmordner weitergeben (Kapitel 13, Ü11)
+weitergeben = ["pyinstaller>=6.11"]
 
 [project.scripts]
 werkstatt-server = "werkstatt.testserver:main"

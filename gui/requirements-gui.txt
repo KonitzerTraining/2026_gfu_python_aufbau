@@ -1,0 +1,7 @@
+# Laufzeit-Abhängigkeiten der Oberfläche für den Linux-Build in linux/Dockerfile.
+# werkstatt selbst kommt als Quelltext dazu (--paths). Die Oberfläche nutzt nur
+# werkstatt.muster, .verlauf und .zeit, die allein mit der Standardbibliothek
+# auskommen. pandas, SQLAlchemy und Playwright gehören deshalb nicht ins Paket.
+# PySide6-Essentials ab 6.10: Linux-Wheels nur für glibc 2.34 oder neuer
+# (manylinux_2_34), also Debian 12 und neuer.
+PySide6-Essentials==6.12.1

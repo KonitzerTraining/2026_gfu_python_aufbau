@@ -2,7 +2,7 @@
 
 Kursprojekt zur zweitägigen Schulung **„Python Aufbau – Daten aus Web und APIs gewinnen, auswerten und speichern“** (Konitzer Training, Dezember 2026). Vorausgesetzt werden Datentypen, Funktionen, Klassen, Dateien, JSON, CSV und erste Schritte mit SQLAlchemy.
 
-**Version 1.2** (02.12.2026) – passend zum Handbuch Version 1.2, das als [Python_Aufbau_Handbuch_v1.2.pdf](Python_Aufbau_Handbuch_v1.2.pdf) im Projekt liegt. Git-Tag `v1.2`, Änderungen in [CHANGELOG.md](CHANGELOG.md).
+**Version 1.3** (03.12.2026) – passend zum Handbuch Version 1.3, das als [Python_Aufbau_Handbuch_v1.3.pdf](Python_Aufbau_Handbuch_v1.3.pdf) im Projekt liegt. Git-Tag `v1.3`, Änderungen in [CHANGELOG.md](CHANGELOG.md).
 
 Der Code ist ausführlich kommentiert. Verweise wie `→ Handbuch 4.6 „Retry mit Backoff“` führen zum passenden Abschnitt im Handbuch.
 
@@ -21,7 +21,7 @@ python -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -e ".[test]"
 python -m playwright install chromium
-pytest -q                             # 73 Tests
+pytest -q                             # 82 Tests (6 davon nur mit PySide6)
 ```
 
 Mit uv geht dasselbe schneller: `uv venv && uv pip install -e ".[test]"`.
@@ -31,7 +31,7 @@ Mit uv geht dasselbe schneller: `uv venv && uv pip install -e ".[test]"`.
 ```bash
 python -m werkstatt.testserver        # Terminal 1: Übungsserver auf http://127.0.0.1:8000
 python beispiele/k03_erste_anfrage.py # Terminal 2: Beispiele je Kapitel
-python -m werkstatt.kette             # Abschlussübung: API → Regex → SQLite → pandas
+python gui/werkstatt_gui.py           # Oberfläche (pip install -e ".[gui]")
 ```
 
 API-Schlüssel des Übungsservers: `schulung-2026` (Header `X-API-Key`). Rate-Limit: 5 Anfragen je Sekunde.
@@ -50,11 +50,12 @@ API-Schlüssel des Übungsservers: `schulung-2026` (Header `X-API-Key`). Rate-Li
 │   ├── verlauf.py        SQLite: fiktiver Browserverlauf                 Kapitel 9
 │   ├── sammlung.py       SQLAlchemy-2-Modelle                            Kapitel 10
 │   ├── auswertung.py     pandas: bereinigen, verbinden, Excel            Kapitel 11
-│   └── kette.py          Abschlussübung                                  Kapitel 12
+│   └── kette.py          Zusatz: alle Schritte in einem Durchlauf
 ├── beispiele/            kurze Skripte je Kapitel (k03_… bis k11_…)
+├── gui/                 Oberfläche mit PySide6 (Kapitel 12), Weitergabe (Kapitel 13)
 ├── werkzeuge/linkpruefer kleines „Fremdwerkzeug“ zum Installieren und Anpassen (Kapitel 2)
 ├── tests/                pytest
-├── Uebungen.md           Übungen Ü1–Ü12
+├── Uebungen.md           Übungen Ü1–Ü11
 └── pyproject.toml
 ```
 

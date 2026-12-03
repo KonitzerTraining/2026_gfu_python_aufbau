@@ -174,7 +174,7 @@ class ApiClient:
                 break
 
     def beitraege(self) -> list[Beitrag]:
-        """Alle Beiträge als Objekte – das nutzt die Auswertungskette in Kapitel 12."""
+        """Alle Beiträge als Objekte – das nutzt die Auswertungskette in kette.py."""
         return [Beitrag.aus_json(d) for d in self.alle_mit_cursor()]
 
     def melden(self, beitrag_id: int, grund: str) -> dict:

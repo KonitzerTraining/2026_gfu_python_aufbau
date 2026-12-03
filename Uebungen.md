@@ -141,19 +141,15 @@ python -m werkstatt.testserver        # http://127.0.0.1:8000, API-Schlüssel sc
 4. Je Konto: Anzahl Hinweise, Summe, erster und letzter Eingang – als Excel-Datei mit zwei Blättern.
 5. Die Besuche aus `daten/History` direkt per SQL in einen DataFrame laden und je Tag zählen.
 
-### Ü11 · Abschlussübung: Auswertungskette (Kapitel 12, 75 Min.)
+### Ü11 · Programm weitergeben (Kapitel 13, optional, 30 Min.)
 
-In Zweiergruppen: Ein Skript, das in einem Durchlauf
+**Basis**
 
-1. alle Beiträge über die API abholt (mit Backoff),
-2. Merkmale per Regex extrahiert und IBANs prüft,
-3. alles in `ergebnis/sammlung.db` ablegt und
-4. mit pandas einen Bericht `ergebnis/bericht.xlsx` schreibt (Übersicht, Konten, Verlauf je Tag).
+1. PySide6 und PyInstaller installieren: `pip install -e ".[gui,weitergeben]"`. Die Oberfläche aus dem Quelltext starten (`python gui/werkstatt_gui.py`) und `--selbsttest` ausprobieren.
+2. Die Oberfläche als Programmordner bauen: `pyinstaller --noconfirm --onedir --windowed --name werkstatt-gui -p src gui/werkstatt_gui.py`.
+3. Das Ergebnis ohne aktive Umgebung aus einem anderen Ordner mit `--selbsttest` prüfen. Wie groß ist der Ordner, wie lange dauert der erste und der zweite Start?
 
-Vergleich mit `python -m werkstatt.kette --eigener-server`.
+**Vertiefung**
 
-**Vertiefung:** Zusätzlich die Hinweise aus Ü10 einbeziehen: Welche Forums-IBAN taucht auch in den Hinweisen auf?
-
-### Ü12 · Programm weitergeben (Kapitel 13, optional)
-
-Die Auswertungskette mit PyInstaller zu einer ausführbaren Datei bündeln und auf einem Rechner ohne Python starten.
+4. Zum Vergleich mit `--onefile` bauen und die Startzeiten vergleichen.
+5. Den Linux-Build mit `bash gui/linux/bauen.sh` nachvollziehen (Docker nötig): Warum wird in `debian:12` gebaut, und was steht in der `.desktop`-Datei?

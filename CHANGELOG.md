@@ -7,6 +7,16 @@ git checkout v1.0      # genau diesen Stand auschecken
 git diff v1.0 v1.1     # Änderungen zwischen zwei Ständen
 ```
 
+## v1.3 – 03.12.2026
+
+Handbuch Version 1.3 (`Python_Aufbau_Handbuch_v1.3.pdf`).
+
+- Neu: grafische Oberfläche mit PySide6 im Ordner `gui/` (Merkmale aus Text, Zeitstempel umrechnen, Browserverlauf), Extra `gui` in `pyproject.toml`, Tests in `tests/test_gui.py`. Handbuch Kapitel 12 „Eine Oberfläche mit PySide6“ ersetzt die Abschlussübung Auswertungskette.
+- Kapitel 13 verpackt jetzt die Oberfläche mit PyInstaller (onedir, Linux-Build in Debian 12, tar.gz, .deb, AppImage).
+- Übungen: Die Übung Auswertungskette entfällt, „Programm weitergeben“ ist jetzt Ü11 (bisher Ü12). Das Modul `werkstatt.kette` bleibt im Projekt.
+- Im Handbuch beginnt jedes Thema mit einem einfachen, fallunabhängigen Einführungsbeispiel.
+- 82 Tests (6 davon nur mit PySide6).
+
 ## v1.2 – 02.12.2026
 
 Handbuch Version 1.2, jetzt als PDF im Projekt (`Python_Aufbau_Handbuch_v1.2.pdf`). Der Code ist gegenüber v1.0 unverändert.

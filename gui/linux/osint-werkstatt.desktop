@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=OSINT-Werkstatt
+Comment=Merkmale aus Text, Zeitstempel umrechnen, Browserverlauf
+# @PFAD@ ersetzt einrichten.sh; im .deb steht hier /opt/osint-werkstatt
+Exec=@PFAD@/werkstatt-gui
+Icon=accessories-text-editor
+Terminal=false
+Categories=Office;Utility;

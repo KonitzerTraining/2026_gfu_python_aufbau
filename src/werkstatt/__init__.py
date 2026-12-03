@@ -18,7 +18,7 @@ zeit                   Kapitel 8 „Zeitstempel und Zeitzonen“
 verlauf                Kapitel 9 „SQLite in der Praxis“
 sammlung               Kapitel 10 „SQLAlchemy kompakt“
 auswertung             Kapitel 11 „Datenauswertung mit pandas“
-kette                  Kapitel 12 „Abschlussübung: Auswertungskette“
+kette                  Zusatz: alle Schritte in einem Durchlauf
 =====================  ===========================================
 """
 
